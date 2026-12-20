@@ -25,7 +25,7 @@ ninja.data = [{
           },
         },{id: "nav-resume",
           title: "Resume",
-          description: "Resume for Dr. C.M. (Kees) Nederhoff - Coastal Scientist specializing in flood risk, hydrodynamics, and nature-based solutions. Last updated October 2025",
+          description: "Resume for Dr. C.M. (Kees) Nederhoff - Coastal Scientist specializing in flood risk, hydrodynamics, and nature-based solutions. Last updated December 2026",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
@@ -133,7 +133,7 @@ ninja.data = [{
         title: 'email',
         section: 'Socials',
         handler: () => {
-          window.open("mailto:%6B%65%65%73.%6E%65%64%65%72%68%6F%66%66@%64%65%6C%74%61%72%65%73-%75%73%61.%75%73", "_blank");
+          window.open("mailto:%63%6D%6E%65%64%65%72%68%6F%66%66@%67%6D%61%69%6C.%63%6F%6D", "_blank");
         },
       },{
         id: 'social-github',
