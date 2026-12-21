@@ -9,7 +9,7 @@
       "region": "California",
       "countryCode": "US"
     },
-    "summary": "Coastal scientist specializing in compound flooding, coastal-estuarine physical processes, and operational hazard modeling. Ph.D. from Delft University of Technology and IHE Delft (2024). Principal Investigator on nearly $6M in federal research funding from USGS, ONR, NRL, and ERDC. Co-developer of SFINCS, a compound flood model used by USGS and the U.S. Navy in 20+ countries. Published 36 peer-reviewed articles (h-index 23, 1,944 citations). Supervised 22 graduate students and one postdoctoral researcher across seven universities.",
+    "summary": "Coastal scientist specializing in compound flooding, coastal-estuarine physical processes, and operational hazard modeling. Ph.D. from Delft University of Technology and IHE Delft (2024). Principal Investigator on nearly $6M in federal research funding from USGS, ONR, NRL, and ERDC. Co-developer of SFINCS, a compound flood model adopted by USGS and the U.S. Navy and used in more than 20 countries. Published 36 peer-reviewed articles (h-index 23, 1,944 citations). Supervised or mentored 22 graduate students and one postdoctoral researcher across seven universities.",
     "profiles": [
       {
         "network": "Google Scholar",
@@ -37,7 +37,7 @@
     "citations_source": "Google Scholar, December 2026",
     "funding_pi": "Nearly $6M as Principal Investigator",
     "funding_total": "A further ~$14.3M in multi-institution awards as Co-PI, Co-I, or collaborator (Deltares USA share ~$960K)",
-    "mentoring": "22 graduate students (6 PhD, 16 MS) and one postdoctoral researcher supervised",
+    "mentoring": "22 graduate students (6 PhD, 16 MS) and one postdoctoral researcher supervised or mentored",
     "software": "Co-developer SFINCS flood model (20+ countries, 1,700+ downloads)"
   },
   "work": [
@@ -51,9 +51,9 @@
         "Co-developed SFINCS, a compound flood model used in 20+ countries and by USGS CoSMoS and U.S. Navy forecasting systems",
         "Published 36 peer-reviewed articles in journals including Nature Climate Change, Coastal Engineering, Geoscientific Model Development, and Natural Hazards and Earth System Sciences",
         "Lead researcher on the San Francisco Bay Community Model (Delft3D FM), providing shared modeling infrastructure for regional flood risk and adaptation analysis",
-        "Supervised 22 graduate students (6 PhD, 16 MSc) and one postdoctoral researcher across seven universities, with the research of eight of these 23 resulting in a peer-reviewed or in-review publication",
-        "Deltares USA lead for Arctic coastal hazards research across ONR MURI (thermo-morphodynamics), NSF ACTION (community resilience), and USGS CoSMoS-Alaska",
-        "Led $1M+ in applied coastal modeling projects for Alameda County Flood Control District, including compound coastal-riverine flood assessment and rainfall downscaling",
+        "Supervised or mentored 22 graduate students (6 PhD, 16 MSc) and one postdoctoral researcher across seven universities, with the research of eight of these 23 resulting in a peer-reviewed or in-review publication",
+        "Co-Investigator on Arctic coastal hazards research: lead coastal scientist for the coastal-hazard modeling in NSF ACTION and coastal modeling for the Barter Island erosion studies in the ONR MURI; lead developer of Arctic-XBeach",
+        "Led $1M+ in applied coastal modeling projects for the Alameda County Flood Control District, including regional coastal-riverine flood hazard maps and groundwater-coupled channel and restoration modeling",
         "Completed Ph.D. in Coastal Engineering at TU Delft / IHE Delft (2024) while maintaining full-time research program"
       ]
     },
@@ -62,13 +62,12 @@
       "position": "Visiting Scientist",
       "location": "Santa Cruz, CA",
       "startDate": "2019-06-01",
-      "summary": "Co-developer of the Coastal Storm Modeling System (CoSMoS), a dynamic downscaling framework for assessing compound flooding impacts along the U.S. coastline.",
+      "summary": "Co-lead of Coastal Storm Modeling System (CoSMoS) development, delivering compound-flood and sea-level-rise projections for the Southeast Atlantic, Puget Sound, Alaska, and Northern California coasts.",
       "highlights": [
-        "Principal Investigator on $4.2M USGS research portfolio spanning CoSMoS nationwide expansion, groundwater-flood coupling, and regional hazard assessments",
-        "Co-developed and applied SFINCS compound flood model as the core computational engine for CoSMoS flood hazard mapping across multiple U.S. regions",
-        "Co-authored Nature Climate Change paper on Southeast Atlantic multi-hazard projections, quantifying exposure of 70%+ of coastal residents to shallow groundwater under 1 m SLR",
-        "Led development of integrated compound flooding methods coupling storm surge, wave overtopping, riverine discharge, precipitation, and shallow groundwater for urban estuarine environments",
-        "Trained USGS staff nationwide in SFINCS, CoSMoS, XBeach, and Delft3D applications"
+        "Principal Investigator on $4.2M in USGS cooperative agreements, including the CoSMoS U.S. Expansion, groundwater model development, and regional wave climate characterization",
+        "Co-developed SFINCS, used by USGS within CoSMoS for compound flood hazard mapping",
+        "Co-authored Nature Climate Change paper on Southeast Atlantic multi-hazard projections, which found that with 1 m of sea level rise about 70% of coastal residents live where groundwater becomes shallow or emerges",
+        "Led development of integrated compound flooding methods coupling storm surge, wave overtopping, riverine discharge, precipitation, and shallow groundwater for urban estuarine environments"
       ]
     },
     {
@@ -79,10 +78,9 @@
       "endDate": "2019-06-01",
       "summary": "Developed and validated process-based coastal models (Delft3D, XBeach, SWAN) for storm surge, wave-driven flooding, morphodynamics, and tropical cyclone hazard assessment.",
       "highlights": [
-        "Initiated synthetic tropical cyclone modeling research (TCWiSE) later formalized as Ph.D. dissertation",
-        "Co-developed Delft Dashboard (DDB), an open-source tool for rapid setup of hydrodynamic models",
-        "Guest lecturer at TU Delft and IHE Delft, teaching MSc-level coastal modeling courses (2015-2019)",
-        "Contributed to international projects with NOAA, World Bank, and coastal agencies in West Africa, the Caribbean, and South/Southeast Asia"
+        "Led synthetic tropical cyclone modeling (TCWiSE), later formalized in doctoral research and applied in World Bank and national coastal-risk assessments",
+        "Contributor to Delft Dashboard (DDB), an open-source tool for rapid setup of hydrodynamic models",
+        "Guest lecturer at TU Delft and IHE Delft, teaching MSc-level coastal modeling courses (2015-2019)"
       ]
     }
   ],
@@ -93,9 +91,9 @@
       "studyType": "Ph.D.",
       "startDate": "2022-01-01",
       "endDate": "2024-06-01",
-      "thesis": "Navigating the Storm: New Approaches to Tropical Cyclone Risk Analysis",
+      "thesis": "Navigating the Storm: New Approaches to Tropical Cyclone Risk Analyses and Their Implications for Coastal Flooding Predictions",
       "advisors": "Prof. Dano Roelvink, Dr. Ap van Dongeren, Dr. José Álvarez Antolínez",
-      "summary": "Completed part-time while employed full-time at Deltares USA. Developed probabilistic frameworks for tropical cyclone hazard assessment, now adopted by USGS CoSMoS, Navy forecasting systems, and state-level agencies nationwide"
+      "summary": "Completed part-time while employed full-time at Deltares USA. Developed probabilistic frameworks for tropical cyclone hazard assessment, since used in USGS CoSMoS and in the Navy flood-forecasting systems PSIPS and FHICS"
     },
     {
       "institution": "Delft University of Technology",
@@ -126,7 +124,7 @@
     },
     {
       "name": "Beyond the 100-year flood: probabilistic flood hazard assessment for King and Pierce Counties under future climate scenarios",
-      "authors": "Nederhoff, K., Parker, K., & Grossman, E.",
+      "authors": "Nederhoff, K., Parker, K., & Grossman, E. E.",
       "publisher": "Natural Hazards and Earth System Sciences",
       "releaseDate": "2026-07-13",
       "volume": "26(7)",
