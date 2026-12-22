@@ -1,9 +1,39 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
-  color: "#00369f"
+# Journal badges on the Publications page (abbr field in papers.bib).
+# No color set: badges use the site's theme color, which follows light/dark mode.
 
-"PhysRev":
-  url: https://journals.aps.org/
-
-"Vision":
-  color: "#009f36"
+"CEE":
+  url: https://www.nature.com/commsenv/
+"NHESS":
+  url: https://www.natural-hazards-and-earth-system-sciences.net/
+"ATMOS":
+  url: https://www.sciencedirect.com/journal/atmospheric-research
+"ERL":
+  url: https://iopscience.iop.org/journal/1748-9326
+"JWPCOE":
+  url: https://ascelibrary.org/journal/jwped5
+"GMD":
+  url: https://www.geoscientific-model-development.net/
+"NCC":
+  url: https://www.nature.com/nclimate/
+"CENG":
+  url: https://www.sciencedirect.com/journal/coastal-engineering
+"OCEMOD":
+  url: https://www.sciencedirect.com/journal/ocean-modelling
+"NAHA":
+  url: https://link.springer.com/journal/11069
+"SCI REP":
+  url: https://www.nature.com/srep/
+"WATER":
+  url: https://www.mdpi.com/journal/water
+"CSR":
+  url: https://www.sciencedirect.com/journal/continental-shelf-research
+"TC":
+  url: https://www.the-cryosphere.net/
+"JHYDRO":
+  url: https://iwaponline.com/jh
+"JGR":
+  url: https://agupubs.onlinelibrary.wiley.com/journal/21699291
+"REC":
+  url: https://link.springer.com/journal/10113
+"OCM":
+  url: https://www.sciencedirect.com/journal/ocean-and-coastal-management
