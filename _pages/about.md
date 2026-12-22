@@ -40,4 +40,6 @@ These themes are applied across two primary geographic programs: San Francisco B
 
 I hold a Ph.D. in Coastal Engineering from TU Delft and IHE Delft (2024), completed while maintaining a full-time research program. I have served as Principal Investigator on nearly $6M in federal research funding from USGS, ONR, NRL, and ERDC, and have supervised or mentored 22 graduate students across seven universities. I am passionate about teaching and mentoring — through short courses at international conferences, guest lectures at UC Berkeley, UC Santa Cruz, and TU Delft, and more than 20 hands-on short courses for practitioners in academia, government, and consulting.
 
+If you work on coastal flooding, SFINCS or Arctic coasts and see a project, proposal or student topic we could take on together, send me an email. I am especially interested in co-supervising MSc and PhD students.
+
 Outside of work, you'll find me trail running in the East Bay hills, cooking new meals with my wife, or backpacking in the Sierra Nevada. These places remind me why resilience work matters — we are protecting both communities and the natural environments we love.

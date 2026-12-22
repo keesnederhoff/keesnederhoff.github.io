@@ -7,7 +7,7 @@ first_name: Kees
 middle_name:
 last_name: Nederhoff
 contact_note: >
-  The best way to reach me is via email. I typically respond within 24-48 hours.
+  Email is the best way to reach me. I am glad to hear from students, researchers and agencies working on coastal flooding.
 # Write a compelling professional description (2-3 sentences)
 description: >
   Kees Nederhoff — Coastal Scientist at Deltares USA and USGS Visiting Scientist.
@@ -15,9 +15,9 @@ description: >
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: coastal science and climate adapation # customize to your field
+keywords: coastal science, compound flooding, coastal hazards, climate adaptation, SFINCS, numerical modeling # customize to your field
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
-icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
+icon: 🌊 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
 url: https://keesnederhoff.github.io # the base hostname & protocol for your site
 baseurl: # the subpath of your site, e.g. /blog/. Leave blank for root
@@ -64,9 +64,9 @@ max_width: 930px
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
 # see https://schema.org/docs/faq.html for more information
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
-serve_schema_org: false # Include Schema.org in the HTML head
-og_image: # The site-wide (default for all links) Open Graph preview image
+serve_og_meta: true # Include Open Graph meta tags in the HTML head
+serve_schema_org: true # Include Schema.org in the HTML head
+og_image: https://keesnederhoff.github.io/assets/img/og_card.jpg # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification
@@ -186,15 +186,10 @@ exclude:
   - lighthouse_results/
   - package.json
   - package-lock.json
-  - _pages/about_einstein.md
   - purgecss.config.js
   - README.md
   - readme_preview/
   - vendor
-  - _pages/profiles.md
-  - _pages/books.md
-  - _pages/dropdown.md
-  - _books/the_godfather.md
   - _pages/projects.md
   - _pages/teaching.md
 
